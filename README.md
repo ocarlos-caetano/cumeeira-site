@@ -2,7 +2,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cumeeira · Orçamento de obra</title>
+<title>Cumeeira - Orçamento de obra</title>
 <meta name="description" content="Cumeeira: calcule o orçamento da sua obra com mão de obra, material, imprevistos e margem.">
 <meta name="theme-color" content="#F2B632">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
